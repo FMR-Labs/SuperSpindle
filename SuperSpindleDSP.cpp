@@ -17,7 +17,6 @@ namespace
   constexpr const char* kParamNames[] = { "bass", "middle", "treble", "gain", "type", "volume", "footsw"};
 
   // Valeurs initiales de SuperSpindle.cpp, normalisées 0..1.
-  // valeurs redondantes avec Parameters dans SuperSpindleDPS.h ! Est-ce que l'on peut se passer de l'un ou de l'autres ?
   constexpr float kParamDefaults[] = { 0.5f, 0.5f, 0.5f, 0.3f, 0, 0.5f, 1 };
 
   inline float Clamp01(float val) { return std::clamp(val, 0.0f, 1.0f); }

@@ -10,7 +10,6 @@
 
 #include <algorithm>
 
-// utiliser struct Parameters et SuperSpindleDSP::SetParam pour ne pas dupliquer les infos ?
 SuperSpindle::SuperSpindle(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(SrSp_kNumParams, kNumPresets))
 {
   GetParam(SrSp_kBass)->InitDouble("Bass", 0.5, 0.001, 0.999, 0.001);
