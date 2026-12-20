@@ -2,6 +2,10 @@
 
 **Fuzz with a Twist.**
 
+<p align="center">
+  <img alt="Super Spindle" title="Super Spindle" src="docs/SuperSpindle.png">
+</p>
+
 Inspired by the legendary Axis Fuzz, Super Spindle delivers three distinct fuzz voices, each with its own character, attitude and sonic personality.
 
 Three dedicated neural models capture the nuances of each voicing, followed by a carefully crafted 3-band EQ that puts the final tone-shaping in your hands.
@@ -12,13 +16,14 @@ From vintage fuzz textures to bold, cutting-edge tones, Super Spindle gives you 
 
 This plugin models a real analog pedal that we developed.
 
-Distributed as a free **Windows VST3** plugin by [FMR Labs](https://github.com/FMR-Labs). Built with **iPlug2**.
+*All pedals and brand names are trademarks of their respective owners. They are used for identification purposes only; FMR Labs is not affiliated with, endorsed or sponsored by any of them.*
 
-<p align="center">
-  <img alt="Super Spindle" title="Super Spindle" src="docs/SuperSpindle.png">
-</p>
+---
 
-> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.
+Distributed as a free **Windows VST3 & CLAP and macOS VST3, CLAP & AU** plugin by [FMR Labs](https://github.com/FMR-Labs). Built with **iPlug2**.
+
+> [!WARNING]
+> The **macOS build is untested**: it has only been compiled (GitHub Actions), never run on a real Mac or in a DAW. It is a **universal build (Apple Silicon and Intel), macOS 13 or later**, and neither architecture has been run yet. **Beta testers wanted**: if you have a Mac, please report your results (macOS version, Mac type Intel or Apple Silicon, DAW) by opening an issue or writing to FMRLabsVST@gmail.com.
 
 ---
 
@@ -48,22 +53,13 @@ Host (any fs, 1-2 ch)
 
 | Indicator | Measured | Green | Orange | Red |
 |---|---|---|---|---|
-| Input LED | Level after PreGain | below -9 dB | below -3 dB | above |
+| Input LED | Input level | below -9 dB | below -3 dB | above |
 
 Input LED thresholds are relative to a 4.5 full scale.
 
----
+## Download
 
-## Installation (Windows)
-
-> Binaries will be published on the **[Releases](../../releases)** page. Until then, there is nothing to download.
-
-1. Download the latest `.zip` from the **[Releases](../../releases)** page. It contains the plugin, a `README_FMR_SuperSpindle.txt` (installation, license, third-party notices) and the font license file.
-2. Extract the `.vst3` file.
-3. Copy it into your VST3 folder (usually `C:\Program Files\Common Files\VST3`).
-4. Rescan plugins in your DAW.
-
----
+Download the latest `.zip` for your system from the **[Releases](../../releases)** page.
 
 ## About this repository (source code notice)
 
@@ -81,7 +77,7 @@ This repository contains the **iPlug2 wrapper and UI** of Neural Preamp: plugin 
 | `SuperSpindleDSP.h / .cpp` | Plugin audio callback |
 | `SuperSpindleGUI.h / .cpp` | Plugin UI |
 | `config.h` | iPlug2 plugin configuration (IDs, channels, UI size, resources) |
-| `CMakeLists.txt` | iPlug2 CMake project (VST3 target) |
+| `CMakeLists.txt` | iPlug2 CMake project (VST3, CLAP and AU targets) |
 | `resources/` | Windows resources (`main.rc`, `resource.h`); images are not included |
 
 ### Building the wrapper structure (reference only)
@@ -93,11 +89,13 @@ cmake -B build -DIPLUG2_DIR=<path to iPlug2>
 cmake --build build --config Release
 ```
 
----
-
 ## License
 
 * **Source code in this repository** (iPlug2 UI and wrapper): [MIT License](LICENSE). The MIT license covers the code only. Fonts and images are not part of this repository and keep their own terms, see [THIRD_PARTY.md](THIRD_PARTY.md).
-* **Compiled binaries (`.vst3`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
+* **Compiled binaries (`.vst3`, `.clap`, `.component`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
 
 *VST is a trademark of Steinberg Media Technologies GmbH.*
+
+*Audio Unit is a trademark of Apple, Inc.*
+
+> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.

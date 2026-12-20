@@ -13,7 +13,7 @@
 SuperSpindle::SuperSpindle(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(SrSp_kNumParams, kNumPresets))
 {
   GetParam(SrSp_kBass)->InitDouble("Bass", 0.5, 0.001, 0.999, 0.001);
-  GetParam(SrSp_kMiddle)->InitDouble("Treble", 0.5, 0.001, 0.999, 0.001);
+  GetParam(SrSp_kMiddle)->InitDouble("Middle", 0.5, 0.001, 0.999, 0.001);
   GetParam(SrSp_kTreble)->InitDouble("Treble", 0.5, 0.001, 0.999, 0.001);
 
   GetParam(SrSp_kGain)->InitDouble("Gain", 0.3, 0.1, 0.999, 0.001);

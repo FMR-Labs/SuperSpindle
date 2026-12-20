@@ -25,7 +25,6 @@ enum SrSp_EParams
 enum SrSp_EControlTags
 {
   SrSp_kCtrlInputLED = 0,
-  SrSp_kCtrlOutputLED,
   SrSp_kCtrlLED,
   SrSp_kNumLeds
 };
@@ -43,7 +42,7 @@ public:
     float middle = 0.5f;
 
     float gain = 0.3f;
-    float type = 0.0f;
+    int type = 0;
     float volume = 0.5f;
 
     int footSw = 1;

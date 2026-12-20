@@ -53,7 +53,6 @@ void SuperSpindleGUI::Build(iplug::igraphics::IGraphics* pGraphics, float x, flo
 
 	pGraphics->AttachControl(new IBKnobControl(gainKnob, knobBitmap, slot + SrSp_kGain));
 	pGraphics->AttachControl(new IBKnobControl(typeSwitch, switchBitmap, slot + SrSp_kType));
-//	if( displayLed )	pGraphics->AttachControl(new iplug::igraphics::ILEDControl(volumeLed, LedVerte), slot + SrSp_kCtrlOutputLED + kNumStartLED);
 	pGraphics->AttachControl(new IBKnobControl(volumeKnob, knobBitmap, slot + SrSp_kVolume));
 
 	if( displayLed )	pGraphics->AttachControl(new iplug::igraphics::ILEDControl(inputLed, LedVerte), slot + SrSp_kCtrlInputLED + kNumStartLED);

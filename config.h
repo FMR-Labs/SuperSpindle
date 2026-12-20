@@ -1,12 +1,12 @@
 #define PLUG_NAME "Super Spindle"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010000
-#define PLUG_VERSION_STR "1.0.0"
+#define PLUG_VERSION_HEX 0x00010001
+#define PLUG_VERSION_STR "1.0.1"
 #define PLUG_UNIQUE_ID 'SrSp'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
 #define PLUG_EMAIL_STR "FMRLabsVST@gmail.com"
-#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR"
+#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR Labs"
 #define PLUG_CLASS_NAME SuperSpindle
 
 #define BUNDLE_NAME "Super Spindle"
@@ -38,6 +38,11 @@
 #define AUV2_VIEW_CLASS_STR "SuperSpindle_View"
 
 #define VST3_SUBCATEGORY "Fx|Distortion"
+
+#define CLAP_MANUAL_URL "https://github.com/FMR-Labs/SuperSpindle"
+#define CLAP_SUPPORT_URL "https://github.com/FMR-Labs/SuperSpindle"
+#define CLAP_DESCRIPTION "The legendary Axis Fuzz followed by a 3-band EQ"
+#define CLAP_FEATURES "audio-effect", "distortion", "mono", "stereo"
 
 #define APP_NUM_CHANNELS 2
 #define APP_N_VECTOR_WAIT 0
